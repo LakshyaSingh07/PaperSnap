@@ -279,13 +279,13 @@ function App() {
             <div className="flex items-center flex-shrink-0">
               {/* Desktop version */}
               <a 
-                href="https://lakshyasingh.com" 
+                href="#" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="hidden md:flex items-center gap-2 px-4 py-2 rounded-lg bg-white/80 hover:bg-white border border-purple-200 hover:border-purple-400 transition-all duration-300 shadow-sm hover:shadow-md group"
               >
                 <span className="text-sm font-medium text-gray-700 group-hover:text-purple-600 whitespace-nowrap">
-                  Created by <span className="font-semibold">Lakshya Singh</span>
+                  Created by <span className="font-semibold">Aastha Rawat</span>
                 </span>
                 <svg 
                   className="w-4 h-4 text-gray-500 group-hover:text-purple-600 transition-colors" 
@@ -299,13 +299,13 @@ function App() {
               
               {/* Mobile/Tablet version - Compact with name */}
               <a 
-                href="https://lakshyasingh.com" 
+                href="#" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="md:hidden flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/80 hover:bg-white border border-purple-200 hover:border-purple-400 transition-all duration-300 shadow-sm hover:shadow-md group"
               >
                 <span className="text-xs font-semibold text-gray-700 group-hover:text-purple-600 whitespace-nowrap">
-                  Lakshya Singh
+                  Aastha Rawat
                 </span>
                 <svg 
                   className="w-3.5 h-3.5 text-gray-500 group-hover:text-purple-600 transition-colors flex-shrink-0" 
@@ -587,7 +587,7 @@ function App() {
               <span className="text-purple-300 hidden sm:inline">•</span>
               <span className="flex items-center gap-1 sm:gap-1.5 flex-wrap justify-center">
                 <span className="whitespace-nowrap">Made with <span className="animate-heartbeat">❤️</span> by</span>
-                <span className="font-semibold text-gray-700">Lakshya Singh</span>
+                <span className="font-semibold text-gray-700">Aastha Rawat</span>
               </span>
               <span className="text-purple-300 hidden sm:inline">•</span>
               <span className="text-gray-500 w-full sm:w-auto mt-1 sm:mt-0">All Rights Reserved</span>
